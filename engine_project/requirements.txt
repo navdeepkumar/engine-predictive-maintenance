@@ -1,0 +1,8 @@
+# Dependencies for the GitHub Actions pipeline jobs (Python 3.11).
+# Pinned to the versions used in this notebook so the committed model loads the same everywhere.
+numpy==2.0.2
+pandas==2.2.3
+scikit-learn==1.6.1
+xgboost==2.1.4
+joblib==1.4.2
+mlflow==3.0.1

@@ -1,0 +1,10 @@
+# Local artefacts that are not committed (the pipeline regenerates them)
+mlruns/
+mlartifacts/
+workflow_artifacts/
+engine_project/data/processed/
+# Run record with a timestamp: the pipeline writes a fresh one and uploads it as an artifact
+engine_project/data/registration.json
+__pycache__/
+*.pyc
+.env
