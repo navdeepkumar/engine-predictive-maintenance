@@ -1,0 +1,81 @@
+{
+  "best_model": "GradientBoosting",
+  "selection_metric": "cv_roc_auc",
+  "best_params": {
+    "subsample": 0.7,
+    "n_estimators": 100,
+    "min_samples_leaf": 10,
+    "max_depth": 3,
+    "learning_rate": 0.05
+  },
+  "cv_roc_auc": 0.7017,
+  "test_metrics": {
+    "accuracy": 0.6673,
+    "precision": 0.6926,
+    "recall": 0.849,
+    "f1": 0.7629,
+    "roc_auc": 0.7038
+  },
+  "features": [
+    "engine_rpm",
+    "lub_oil_pressure",
+    "fuel_pressure",
+    "coolant_pressure",
+    "lub_oil_temp",
+    "coolant_temp"
+  ],
+  "feature_ranges": {
+    "engine_rpm": {
+      "min": 61.0,
+      "median": 748.0,
+      "max": 2239.0
+    },
+    "lub_oil_pressure": {
+      "min": 0.0034,
+      "median": 3.1646,
+      "max": 7.2656
+    },
+    "fuel_pressure": {
+      "min": 0.0032,
+      "median": 6.1942,
+      "max": 21.1383
+    },
+    "coolant_pressure": {
+      "min": 0.0025,
+      "median": 2.1732,
+      "max": 7.4785
+    },
+    "lub_oil_temp": {
+      "min": 71.322,
+      "median": 76.8167,
+      "max": 89.5808
+    },
+    "coolant_temp": {
+      "min": 62.446,
+      "median": 78.341,
+      "max": 195.5279
+    }
+  },
+  "risk_bands": {
+    "High": {
+      "min_probability": 0.7,
+      "test_readings": 1470,
+      "share_pct": 37.6,
+      "faulty_pct": 81.0
+    },
+    "Medium": {
+      "min_probability": 0.5,
+      "test_readings": 1549,
+      "share_pct": 39.6,
+      "faulty_pct": 58.1
+    },
+    "Lower": {
+      "min_probability": 0.0,
+      "test_readings": 888,
+      "share_pct": 22.7,
+      "faulty_pct": 41.9
+    }
+  },
+  "mlflow_run_id": "0f449bbf2d7544d6b9c6f643212b1b7b",
+  "trained_at_utc": "2026-12-22T13:03:16+00:00"
+}
