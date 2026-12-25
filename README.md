@@ -5,6 +5,8 @@ temperatures) and ranks engines by risk, so that a maintenance crew knows which 
 Every push to `main` retrains the model with GitHub Actions and commits the best one back to this
 repository, where the Streamlit app loads it.
 
+**Live app:** https://engine-predictive-maintenance-navdeep-kumar.streamlit.app
+
 ## Repository structure
 
 ```
